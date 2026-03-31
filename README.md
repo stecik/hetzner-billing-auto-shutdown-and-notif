@@ -2,6 +2,7 @@
 
 A GitHub Actions-based monitoring tool that tracks Hetzner server bandwidth usage, sends Slack alerts when thresholds are exceeded, and can automatically shut down servers to prevent excessive bandwidth charges.
 
+
 ## Overview
 
 This tool monitors your Hetzner Cloud servers' bandwidth usage and:
