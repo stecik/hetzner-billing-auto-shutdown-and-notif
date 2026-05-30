@@ -133,5 +133,5 @@ To run the script locally:
 This script is provided as-is and without warranty. Use it at your own risk!
 
 ## License
-
+  
 [MIT License](LICENSE)
